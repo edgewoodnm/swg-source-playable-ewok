@@ -1,0 +1,23 @@
+# Keep personal inputs, game files and all compiled products out of the tree.
+*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/INSTALL.md
+!/LICENSE
+!/requirements.txt
+!/stage.py
+!/assemble.py
+!/test_assemble.py
+!/data/
+!/native/
+!/motion/
+!/ui/
+!/data/*.py
+!/native/*.py
+!/motion/*.py
+!/ui/*.py
+!/data/README.md
+!/native/README.md
+!/motion/README.md
+!/ui/README.md
